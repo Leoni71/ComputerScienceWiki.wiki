@@ -1,4 +1,4 @@
-# **Discuss some confusing part of python**
+# **Discuss some Python**
 
 * **(Reverse)Slice**
   
