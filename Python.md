@@ -24,7 +24,7 @@
 
   Summary:
 
-   **When the step parameter becomes a negative value, the indexes of elements won’t change, but the start and the end position are switched**
+   **When the step parameter becomes a negative value, the indexes of elements won’t change, but the start and the end position are switched!!!**
 
    **Besides, if there is a direction conflict, it will always return an empty list `[]`**
 
