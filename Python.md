@@ -8,19 +8,19 @@
   Let’s create a list:  `a = [1,2,3,4,5,6]`
   
   With input:  `a[::-1]`
-  Obviously we got:  > [6,5,4,3,2,1]
+  Obviously we got:  `[6,5,4,3,2,1]`
 
   With:  `a[:3:-1]`
-  Output is:  > [6,5]
+  Output is:  `[6,5]`
 
   With:  `a[3::-1]`
-  Output is:  > [4,3,2,1]
+  Output is:  `[4,3,2,1]`
 
   With:  `a[4:2:-1]`
-  Output is:  > [5,4]
+  Output is:  > `[5,4]`
 
   With:  `a[2:4:-1]`
-  Output is:  > []
+  Output is:  > `[]`
 
   Summary:
 
