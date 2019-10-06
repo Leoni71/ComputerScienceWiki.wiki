@@ -1,4 +1,4 @@
 Welcome to my wiki!
 
-I use this page to record the learning path of a rookie. 
+I use this page to record my rookie learning path. 
 
