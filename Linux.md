@@ -1,10 +1,52 @@
-* **Linux command:**
+# **Linux command:**
 
-    -mkdir: `mkdir “name”`
+   -mkdir: `mkdir “name”`
 
-    -mv: `mv “directory/file” “path”`
+   -mv: `mv “directory/file” “path”`
 
 
 ***
 
-* **Vim:**
+# **Vi/Vim:**
+
+   >UNIX/LINUX has a number of editors that can process the contents of text files. There are line editors, such as _ed_ and _ex_, which display a line of the file on the screen; and there are screen editors, such as _vi_ and _emacs_, which display a part of the file on your terminal screen. And _vi_ is the most useful standard text editor on our system.(_vi_ is short for _visual_ editor and is pronounced "vee-eye".)  
+   To many beginners, _vi_ looks unintuitive and cumbersome----instead of using special control keys for word processing functions and just letting you type normally, it uses all of the regular keyboard keys for issuing commands. When the keyboard keys are issuing commands, _vi_ is said to be in **_command mode_**. You must be in a special **_insert mode_** before you can type actual text on the screen. In addition, there seem to be so many commands. Once you start learning, however, you realize that _vi_ is well designed. You need only a few keystrokes to tell _vi_ to do complex tasks.
+
+   >As with any skill, the more editing you do, the easier the basics become, and the more you can accomplish. Once you are used to all the powers you have while editing with _vi_, you may never want to return to any "simpler" editor.
+   ***
+## Opening and Closing Files
+The very first thing one need to know is how to get into vi/vim editor: `$ vi [filename]`
+
+If the file doesn't exist, it will open a new file in the directory with the name we gave it. 
+
+Then, we open a file. And _vi_ copies the file to be edited into a **_buffer_**(an area temporarily set aside in memory), displays the buffer(though you can see only one screenful at a time), and lets you add, delete, and change text. When you save your edits, _vi_ copies the edited buffer back into a permanent file, replacing the old file of the same name. Remember that **you are always working on a _copy_ of your file in the buffer, and that your edits will not affect your original file until you save the buffer.** Saving your edits is also called "writing the buffer", or more commonly, "writing your file".
+
+After finishing editing, we have to back to _command mode_ by pressing the `ESC` key, then, using _vi_ command or **_ex_ command** to quit.
+
+## Command modes
+_vi_ 's command mode is the initial or "default" mode.
+
+In general, _vi_ commands are:
+ * case sensitive
+ * not shown(or "echoed") on the screen when you type them
+ * do not require a `RETURN` 
+
+There is also a group of commands that echo on the bottom line of the screen. Bottom-line commands are preceded by different symbols. 
+
+The slash(**/**) and the question mark(**?**) begin **search commands**.
+
+**A colon (:) begins all _ex_ commands. _ex_ commands are those that are used by the _ex_ line editor. The _ex_ editor is available to you when you use _vi_ , because _ex_ is the underlying editor, and _vi_ is really just its "visual" mode.**
+
+## Basic commands
+### _vi_  Command
+`i` insert
+
+`cw` change word
+
+`ZZ` Give the write and save command.
+### _ex_  Command
+`:w`  save your file but not quit _vi_ 
+
+`:q`  quit if you haven't made any edits 
+
+`:wq` both save your edits and quit (it's equivalent to `ZZ`) 
