@@ -41,9 +41,10 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 ### _vi_  Command
 `i` insert
 
+`ZZ` Give the write and save command.
+
 `cw` change word
 
-`ZZ` Give the write and save command.
 ### _ex_  Command
 `:w`  save your file but not quit _vi_ 
 
