@@ -45,17 +45,35 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 
 `a` append. It works in almost the same way as `i`,except that text is inserted _after_ the cursor rather than _before_ the cursor.
 
-`d` delete
+`d(text object)` delete text. Like `c`, `d` also has command like `db`, `d0`, `d$`
+
+`dw` delete a word **beginning where the cursor is positioned.** (always deletes the space before the next word)
+
+`de` delete only to the end of a word. `dE` will delete to the end of a word, including punctuation.
+
+`dd` deletes the entire line that the cursor is on.
+
+`D` deletes from the the cursor position to the end of the line(it's a shortcut for `d$`)
+
+`x` deletes a single character. `X` deletes the character before the cursor.
 
 `p` put
 
 `y` yank
 
-`c(text object)` change words or line.   `C` equals to `c$`: change characters from the current cursor position to the end of the line.
+`~` change the case of a letter.
+
+`c(text object)` change words or line. `C` equals to `c$`: change characters from the current cursor position to the end of the line.
+
+`cw` change the word.(_from the cursor to the end of that word_) 
 
 `cc` change the entire current line no matter where the cursor is located on the line.
 
-`r` replaces a single character with another single character.   `R`
+`r` replaces a single character with another single character. `R` enters overstrike mode which means you can do that operation repeatedly until a `ESC`.
+
+`s` replace text with more than one character into an arbitrary length text you want.
+
+`S` deletes the entire line no matter where the cursor is.(just like `cc`)
 
 `h` Moving the cursor left, one space
 
