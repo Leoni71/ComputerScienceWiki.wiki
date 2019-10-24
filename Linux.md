@@ -46,9 +46,20 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 `cw` change word
 
 `h` Moving the cursor left, one space
+
 `j` Moving the cursor down, one line
+
 `k` Moving the cursor up, one line
+
 `l` Moving the cursor right, one space
+
+`b` Moving the cursor left to the next first character of the previous word.
+
+`w` Moving the cursor right to the next first character of the next word.
+
+`0` Moving the cursor left to the first character of the line.
+
+`$` Moving the cursor right to the last character of the line.
 
 ### _ex_  Command
 `:w`  save your file but not quit _vi_ 
