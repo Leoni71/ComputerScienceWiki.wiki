@@ -45,6 +45,11 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 
 `cw` change word
 
+`h` Moving the cursor left, one space
+`j` Moving the cursor down, one line
+`k` Moving the cursor up, one line
+`l` Moving the cursor right, one space
+
 ### _ex_  Command
 `:w`  save your file but not quit _vi_ 
 
