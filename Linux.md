@@ -39,11 +39,23 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 
 ## Basic commands
 ### _vi_  Command
-`i` insert
-
 `ZZ` Give the write and save command.
 
-`cw` change word
+`i` insert
+
+`a` append. It works in almost the same way as `i`,except that text is inserted _after_ the cursor rather than _before_ the cursor.
+
+`d` delete
+
+`p` put
+
+`y` yank
+
+`c(text object)` change words or line.   `C` equals to `c$`: change characters from the current cursor position to the end of the line.
+
+`cc` change the entire current line no matter where the cursor is located on the line.
+
+`r` replaces a single character with another single character.   `R`
 
 `h` Moving the cursor left, one space
 
@@ -53,13 +65,17 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 
 `l` Moving the cursor right, one space
 
-`b` Moving the cursor left to the next first character of the previous word.
+`b` Moving the cursor left one block of word at a time.
 
-`w` Moving the cursor right to the next first character of the next word.
+`B` Moving the cursor left one block of word at a time ignoring counting symbols and punctuation.
 
-`0` Moving the cursor left to the first character of the line.
+`w` Moving the cursor right one block of word at a time.
 
-`$` Moving the cursor right to the last character of the line.
+`W` Moving the cursor right one block of word at a time ignoring counting symbols and punctuation.
+
+`0` Moving the cursor left to the beginning of the line.
+
+`$` Moving the cursor right to the end of the line.
 
 ### _ex_  Command
 `:w`  save your file but not quit _vi_ 
