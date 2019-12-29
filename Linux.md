@@ -39,6 +39,12 @@ The slash(**/**) and the question mark(**?**) begin **search commands**.
 
 ## Basic commands
 ### _vi_  Command
+
+***
+#### General Form of _vi_ Commands
+**_(number)(command)(text object)_**
+Here's how this work. _number_ and _command_ are optional. Without them, you simply have a movement command. If you add a _number_, you have a multiple movement. On the other hand, combine a _command(**c**,**d** or **y**)_ with a _text object_ to get an editing command.
+***
 `ZZ` Give the write and save command.
 
 `i` insert
