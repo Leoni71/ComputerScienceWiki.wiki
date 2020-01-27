@@ -9,3 +9,5 @@ I use this page to record my rookie learning path.
 [Python tips](https://github.com/Leoni71/Study_Log/wiki/Python)
 
 [Basic Linux](https://github.com/Leoni71/Study_Log/wiki/Linux)
+
+[Go](https://github.com/Leoni71/Study_Log/wiki/Go)
