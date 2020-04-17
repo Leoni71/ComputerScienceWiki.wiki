@@ -1,4 +1,4 @@
-# **Discuss some Python**
+# **Some Tips in Python**
 
 * **(Reverse)Slice**
   
