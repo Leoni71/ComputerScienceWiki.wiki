@@ -6,7 +6,7 @@ I use this page to record my rookie learning path.
 
 [Basic Jupyter](https://github.com/Leoni71/Study_Log/wiki/Jupyter)
 
-[Python Tips](https://github.com/Leoni71/Study_Log/wiki/Python)
+[Python Tips](https://github.com/Leoni71/Study_Log/wiki/Python-Tips)
 
 [Basic Linux](https://github.com/Leoni71/Study_Log/wiki/Linux)
 
