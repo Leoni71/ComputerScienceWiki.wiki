@@ -1,10 +1,10 @@
 # Preface
 
-On this page, I'm going to write things about how would we use Linux during the development process. It mostly bases on my courses and my practices. So it's pretty direct to the content for solving a problem, it's practical, which means there are **few theoretical** stuffs here. 
+>On this page, I'm going to write things about how would we use Linux during the development process. It mostly bases on my courses and my practices. So it's pretty direct to the content for solving a problem, it's practical, which means there are **few theoretical** stuffs here. 
 
-If you want to know the history, the development path of Linux or the inner-core of Linux, it's better to google it or find some resources such as [鸟哥私房菜](http://cn.linux.vbird.org/linux_basic/linux_basic.php)(which is a tutorial in Chinese) and [Unix/Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/) or you can even take an online course to learn comprehensively. 
+>If you want to know the history, the development path of Linux or the inner-core of Linux, it's better to google it or find some resources such as [鸟哥私房菜](http://cn.linux.vbird.org/linux_basic/linux_basic.php)(which is a tutorial in Chinese) and [Unix/Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/) or you can even take an online course to learn comprehensively. 
 
-Hope this page helps!
+>Hope this page helps!
 
 ***
 # **Linux Basics**
@@ -47,72 +47,72 @@ So how are we gonna move from one directory to another? Just use the simplest co
 So `cd ..` will move us back to the parent directory. Besides, just a `cd` command is equal to `cd ~`, means moving to the our home directory. Similarly, `cd /` move us to the root.
 
 ### **`man`** Check the manual(usage) of a command
-man <command>
+`man <command>`
 
 ###  **`mkdir`** Make directory
-mkdir <name of directory>
+`mkdir <name of directory>`
 
-mkdir -p outerdirectory/innerdirectory
+`mkdir -p outerdirectory/innerdirectory`
 
 ###  **`mv`** Move(file/directory) ; Rename a file
-mv <directory/file> <path of destination>
+`mv <directory/file> <path of destination>`
 
-mv hellooo.c hello.c
+`mv hellooo.c hello.c`
 
 ### **`ls`** List directory contents
-ls _-l_
+`ls _-l_`
 
-ls _-a_
+`ls _-a_`
 
 ### **`less`** View text file screenful at a time
-less <filename>
+`less <filename>`
 
 ### **`rm`** Remove a file
-rm <filename>
+`rm <filename>`
 
 **Be careful!!!** with this command, it might delete all the files in the system and can not be retrieved. It's better to use with command-like option `-i` for a confirmation of it.
 
 ### **`cp`** Make a copy of file or directory
-cp <source> <destination>
+`cp <source> <destination>`
 
-cp -r <source> <destination> (for copy a directory _recursively_)
+`cp -r <source> <destination>` (for copy a directory _recursively_)
 
 ### **`touch`** Create a new file
-touch <filename>
+`touch <filename>`
 
 ### **`echo`**  Echo text back to screen or a file
-echo <text> (e.g. echo "Hello World")(It works like print() function in python or other programming language)
+`echo <text>` (e.g. echo "Hello World")(It works like print() function in python or other programming language)
 
-echo <text> **>** <file> (Write text into the file(Overwrite all the content in the file))
+`echo <text> > <file>` (Write text into the file(Overwrite all the content in the file))
 
-echo <text> **>>** <file> (Write text into the file(Append into it))
+`echo <text> >> <file>` (Write text into the file(Append into it))
 
 ### **`cat`** Display the contents of the file
-cat <filename>
+`cat <filename>`
 
-cat file1.txt > file2.txt (Copy the contents of file1 into file2)
+`cat file1.txt > file2.txt` (Copy the contents of file1 into file2)
 
 ### **`wc`** Word Count
-wc <filename>
+`wc <filename>`
 
 ### **`grep`** Match strings in files
-grep <pattern> <filename>
+`grep <pattern> <filename>`
 
-grep -v <pattern> <filename> (return the lines that don't contain the pattern)
+`grep -v <pattern> <filename>` (return the lines that don't contain the pattern)
 
-grep -i <pattern> <filename> (ignore cases)
+`grep -i <pattern> <filename>` (ignore cases)
 
-grep -w <pattern> <filename> (return matching results that are words, not be a part of the word)
+`grep -w <pattern> <filename>` (return matching results that are words, not be a part of the word)
 
 ### **`head`** Display the top 10(x) lines of a file
-head <filename>
+`head <filename>`
 
-head -n <number> <filename> (set the number of lines you want)
+`head -n <number> <filename>` (set the number of lines you want)
 
 ### **`tail`** Display the last 10(x) lines of a file
-tail <filename>
+`tail <filename>`
 
-tail -n <number> <filename> (set the number of lines you want)
+`tail -n <number> <filename>` (set the number of lines you want)
 
 e.g. `tail -n 20 file.txt | head` View the penultimate 10 lines of a file
 
