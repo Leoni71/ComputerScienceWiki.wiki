@@ -9,14 +9,36 @@ Hope this page helps!
 ***
 # **Linux Basics**
 Most of the time, we use **terminal** to type Linux commands. Terminal is a program where we are able to communicate with computer using commands. It allows us to type input to the computer and see output. Every time we open the terminal, it will prompt a line like this:
+![](https://github.com/Leoni71/Study_Log/blob/master/1.PNG)
 
-**Directory** is an important concept in Linux system, it means the same thing as folder, which is common to us in GUI(Graphic User Interface). All the files and directory in the system are organized in a tree-like structure. Precisely speaking, it's root-like. At the top of the structure, is the **root** directory. Everything is placed somewhere under the root(`/` stands for the root). 
+By `[username@machine CurrentWorkingDirectory] $`, we may understand what information this **command prompt** give us. Here the current working directory is **`~`**, which denotes the **home directory** of this user. We will always be put into this directory when we enter the terminal or log into the system. **`$`** here means the end of the command prompt.
 
-# **Linux command:**
+By the way, **Directory** is an important concept in Linux system, it means the same thing as folder, which is common to us in GUI(Graphic User Interface). All the files and directory in the system are organized in a tree-like structure. Precisely speaking, it's root-like. At the top of the structure, is the **root** directory. Everything is placed somewhere under the root(**`/`** stands for the root). As for the home directory(**`~`**), it's a directory for a certain user. On your own PC, their might be only one home directory for yourself. However, if there are several users sharing the same machine, they need separate places(directories) to save there own files. There might be some other users with similar names to mine, such as "ips12000", then they would have their own home directory in the same level with mine. 
 
-   -mkdir: `mkdir “name”`
+## **Linux command:**
 
-   -mv: `mv “directory/file” “path”`
+### **`pwd`** Pring Working Directory
+
+### **`cd`** Change Directory
+So how are we gonna move from one directory to another? Just use the simplest command _**cd**_ (change directory). Here we need to mention some fundamental concepts: 
+
+**`.`** denotes the current directory, **`..`** denotes the parent directory(one level up from current). 
+
+So `cd ..` will move us back to the parent directory. Besides, just a `cd` command is equal to `cd ~`, means moving to the our home directory. Similarly, `cd /` move us to the root.
+
+### **`man`** Check the manual(usage) of a command
+man _[command]_
+
+###  **`mkdir`** Make Directory
+mkdir _[name of directory]_
+
+###  **`mv`** Move(file/directory) 
+mv _[directory/file] [path of destination]_
+
+### **`ls`** List Directory Contents
+ls _-l_
+
+ls _-a_
 
 
 ***
