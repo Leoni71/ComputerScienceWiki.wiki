@@ -1,3 +1,17 @@
+# Preface
+
+On this page, I'm going to write things about how would we use Linux during the development process. It mostly bases on my courses and my practices. So it's pretty direct to the content for solving a problem, it's practical, which means there are **few theoretical** stuffs here. 
+
+If you want to know the history, the development path of Linux or the inner-core of Linux, it's better to google it or find some resources such as [鸟哥私房菜](http://cn.linux.vbird.org/linux_basic/linux_basic.php)(which is a tutorial in Chinese) and [Unix/Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/) or you can even take an online course to learn comprehensively. 
+
+Hope this page helps!
+
+***
+# **Linux Basics**
+Most of the time, we use **terminal** to type Linux commands. Terminal is a program where we are able to communicate with computer using commands. It allows us to type input to the computer and see output. Every time we open the terminal, it will prompt a line like this:
+
+**Directory** is an important concept in Linux system, it means the same thing as folder, which is common to us in GUI(Graphic User Interface). All the files and directory in the system are organized in a tree-like structure. Precisely speaking, it's root-like. At the top of the structure, is the **root** directory. Everything is placed somewhere under the root(`/` stands for the root). 
+
 # **Linux command:**
 
    -mkdir: `mkdir “name”`
@@ -47,7 +61,7 @@ Here's how this work. _number_ and _command_ are optional. Without them, you sim
 ***
 `ZZ` Give the write and save command.
 
-`i` insert
+`i`  Change into **insert mode**, where we are able to type what we want. (Press `Esc` to exit, which is going back to **command mode**)
 
 `a` append. It works in almost the same way as `i`,except that text is inserted _after_ the cursor rather than _before_ the cursor.
 
