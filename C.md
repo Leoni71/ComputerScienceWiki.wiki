@@ -11,4 +11,21 @@ The `#include <stdio.h>` in the first line is a preprocessor directive, there ar
 
 `printf("Hello, World!\n");`:
 
+## About String
+In C, there is no string type, we use an array of _char_ to store a string. There are mainly two ways:
+
+`char str[] = "Hello";`
+
+`char str[] = {'H','e','l','l','o','\0'}`  Don't forget the "null-character" in this definition. 
+
+**String is _null-terminated_, so the null-character indicates the end of the string(No matter it's at or not at the end of the string.)**
+
+### About string sizes
+`strlen` function returns number of chars before \0
+
+`#include <string.h>` is required to use strlen
+
+`sizeof` function returns amount of space occupied by variable
+
+Both functions return **unsigned long** _-%lu_ format string
 
