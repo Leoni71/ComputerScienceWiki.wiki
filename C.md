@@ -11,6 +11,23 @@ The `#include <stdio.h>` in the first line is a preprocessor directive, there ar
 
 `printf("Hello, World!\n");`:
 
+## About stdio
+### `printf`
+`printf("There are %d students in class.", number);`
+
+`printf` allows for **formatted** printing of values, using **placeholders** in the format string.
+
+Some common place holders:
+* d - _int_
+* ld - _long int_
+* u - _unsigned_(lu for _long unsigned_)
+* f - _float_(lf for _double_)
+* c - _char_
+* s - _string_
+
+### `scanf`
+
+
 ## About String
 In C, there is no string type, we use an array of _char_ to store a string. There are mainly two ways:
 
