@@ -11,6 +11,29 @@ The `#include <stdio.h>` in the first line is a preprocessor directive, there ar
 
 `printf("Hello, World!\n");`:
 
+## Types in C
+### Common datatypes
+* Integer--_int_, _unsigned_,_long_
+* Floating-point--_float_,_double_
+* Character--_char_(must be in **single quotes**: `'A'`,`'4'`)
+* Boolean--_bool_(require **`#include <stdbool.h>`**)
+
+### Constant and Variable
+variables: `int a;`, `float b=0;`
+
+constant: `const int c=32;`
+
+## Decision-Statement and Loop
+### _if_
+
+### _switch_
+
+### _do while_
+
+### _while_
+
+### _for_ 
+
 ## About stdio
 ### `printf`
 `printf("There are %d students in class.", number);`
@@ -26,7 +49,11 @@ Some common place holders:
 * s - _string_
 
 ### `scanf`
+This function works similarly to the printf output function for reading formatted input.
 
+`scanf("%d", &i)` **`&` here is used to get the memory location of the variable**
+
+Function _scanf_ returns a value, it's the number of input items assigned. A return value of **EOF**(which is -1) indicates that no input at all was available.
 
 ## About String
 In C, there is no string type, we use an array of _char_ to store a string. There are mainly two ways:
