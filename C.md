@@ -1,7 +1,7 @@
 # Learn C from Scratch to giving it up(从入门到放弃)
 
 ## Menu
-
+1. 
 # C Basics
 ## Start everything with "Hello World".
 [Hello_World.c](https://github.com/Leoni71/Learning-Path/blob/master/Hello_World.c)
