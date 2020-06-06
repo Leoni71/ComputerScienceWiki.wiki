@@ -9,8 +9,9 @@
  - [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
  - [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
  - [String](https://github.com/Leoni71/Learning-Path/wiki/C#about-string)
-### [File I/O](https://github.com/Leoni71/Learning-Path/wiki/C#file-i-o)
-### [Libraries](https://github.com/Leoni71/Learning-Path/wiki/C#libraries)
+ - [Assertions](https://github.com/Leoni71/Learning-Path/wiki/C#assertion)
+### [File I/O](https://github.com/Leoni71/Learning-Path/wiki/C#file-io-1)
+### [Libraries](https://github.com/Leoni71/Learning-Path/wiki/C#libraries-1)
  - [math.h](https://github.com/Leoni71/Learning-Path/wiki/C#math)
 
 # C Basics
@@ -191,7 +192,30 @@ Both functions return **unsigned long** _-%lu_ format string
 `strcat(s1,s2)` concatenate effect is like s1 = s1 + s2
 Also,**s1 must be declared with a sufficient size**
 
+## Assertion
+Require `#include <assert.h>` to use assertion statements `assert(boolean expression)`, it helps catch bugs. 
+
+If the expression is _false_, program immediately exits with an error message indicating the assertion failed.
+
+e.g.
+```
+int n = 0;
+scanf("%d",&n);
+in n_sq = n*n;
+assert(n_sq >= n);
+```
+With `echo 2000000000 | ./a.out`, the program returns an **Assertion failed** because of **overflow of int**.
 # File I/O
+`fopen("output.txt","w");` open file output.txt in writing mode("w"), there are several possible modes for this function:
+
+* `r`: reading
+* `w`: open file for writing
+* `r+`: open for reading & writing
+* `w+`: open file for reading & writing
+
+**Note: "w" and "w+" cause the named file to be overwritten if it already exists.**
+
+_fopen_ returns a `FILE*` and it will equal `NULL` if _fopen_ failed
 
 # Libraries
 C has many useful libraries we can use directly to solve a problem. We have mentioned _string.h_ in section of string, here we are going to introduce some other helpful ones.
