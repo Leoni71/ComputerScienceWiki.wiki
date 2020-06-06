@@ -133,10 +133,10 @@ In C, there is no string type, we use an array of _char_ to store a string. Ther
 
 **String is _null-terminated_, so the null-character indicates the end of the string(No matter it's at or not at the end of the string.)**
 
-### About string sizes
-`strlen` function returns number of chars before \0
+### String library functions
 
-`#include <string.h>` is required to use strlen
+#### strlen
+`strlen` function returns number of chars before \0
 
 `sizeof` function returns amount of space occupied by variable
 
