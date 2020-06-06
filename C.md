@@ -25,15 +25,58 @@ constant: `const int c=32;`
 
 ## Decision-Statement and Loop
 ### _if_
-
+```
+if(){
+   ...;
+}
+else if(){
+   ...;
+}
+else{
+   ...;
+}
+```
 ### _switch_
-
+```
+switch(){
+   case '':{
+      ...;
+      break;
+   }
+   case '':{
+      ...;
+      break;
+   }
+   default:{
+      ...;
+   }
+}
+```
 ### _do while_
-
+```
+do{
+   ...;
+}while()
+```
 ### _while_
-
+```
+while(){
+   ...;
+}
+```
 ### _for_ 
+```
+for(initialize; boolean expression; update){
+   ...;
+}
+```
+e.g.
 
+```
+for(int i=0;i<10;i++){
+   printf("%d", i);
+}
+```
 ## About stdio
 ### `printf`
 `printf("There are %d students in class.", number);`
