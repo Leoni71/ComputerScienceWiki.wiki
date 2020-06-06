@@ -10,6 +10,7 @@
  - [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
  - [String](https://github.com/Leoni71/Learning-Path/wiki/C#about-string)
  - [Assertions](https://github.com/Leoni71/Learning-Path/wiki/C#assertion)
+ - [Function](https://github.com/Leoni71/Learning-Path/wiki/C#function)
 ### [File I/O](https://github.com/Leoni71/Learning-Path/wiki/C#file-io-1)
 ### [Libraries](https://github.com/Leoni71/Learning-Path/wiki/C#libraries-1)
  - [math.h](https://github.com/Leoni71/Learning-Path/wiki/C#math)
@@ -35,7 +36,27 @@ gcc Hello_World.c
 If we want to change the name of the output file, we can use **-o** flag while using gcc command.
 `gcc source_file.c -o preferred_name`
 
+### Command-line arguments
+args_eg_1.c:
+```
+#include <stdio.h>
 
+int main(int argc, char* argv[]){
+   printf("argc = # arguments + 1: %d\n", argc);
+   for(int i = 0; i < argc; i++){
+      printf("argv[%d] = %s\n", i, argv[i]);
+   }
+   return 0;
+}
+```
+After compiling and running: `gcc args_eg_1.c`, `./a.out rosebud`, it returns:
+
+```
+argc = # arguments + 1: 2
+argv[0] = ./a.out
+argv[1] = rosebud
+```
+Obviously, _argc_ is a parameter that equals the number of command-line arguments. The program name(./a.out here) counts as the first.
 ## Basic Types
 ### Common datatypes
 * Integer--_int_, _unsigned_,_long_
@@ -205,6 +226,25 @@ in n_sq = n*n;
 assert(n_sq >= n);
 ```
 With `echo 2000000000 | ./a.out`, the program returns an **Assertion failed** because of **overflow of int**.
+
+## Function
+Start with an example. 
+###Function definition:
+```
+int foo(char c, int i){
+   return i;
+}
+```
+In this case, we define our own function named _foo_. Every function has a return type, here is _int_ means integer. (A function returning nothing has return type _void_, and does not need a return statement.) Within the parenthesis, is the parameter list, we declare the parameters and their types required for this function.
+
+###Call a function:
+```
+int a = 100;
+char b = 'a';
+int c = foo(b, a);
+```
+Here, variable _c_ will have the value of 100.
+
 # File I/O
 `fopen("output.txt","w");` open file output.txt in writing mode("w"), there are several possible modes for this function:
 
