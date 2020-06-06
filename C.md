@@ -2,11 +2,11 @@
 
 ## Menu
 1. [C Basics](https://github.com/Leoni71/Learning-Path/wiki/C#c-basics)
-- [Start everything with "Hello World"](https://github.com/Leoni71/Learning-Path/wiki/C#start-everything-with-hello-world)
-- [Basic types](https://github.com/Leoni71/Learning-Path/wiki/C#basic-types)
-- [Decision-Statement and loop](https://github.com/Leoni71/Learning-Path/wiki/C#decision-statement-and-loop)
-- [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
-- [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
+ - [Start everything with "Hello World"](https://github.com/Leoni71/Learning-Path/wiki/C#start-everything-with-hello-world)
+ - [Basic types](https://github.com/Leoni71/Learning-Path/wiki/C#basic-types)
+ - [Decision-Statement and loop](https://github.com/Leoni71/Learning-Path/wiki/C#decision-statement-and-loop)
+ - [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
+ - [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
 2.
 # C Basics
 ## Start everything with "Hello World".
