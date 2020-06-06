@@ -9,6 +9,9 @@
  - [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
  - [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
  - [String](https://github.com/Leoni71/Learning-Path/wiki/C#about-string)
+### [File I/O](https://github.com/Leoni71/Learning-Path/wiki/C#file-i-o)
+### [Libraries](https://github.com/Leoni71/Learning-Path/wiki/C#libraries)
+ - [math.h](https://github.com/Leoni71/Learning-Path/wiki/C#math)
 
 # C Basics
 ## Start everything with "Hello World".
@@ -192,7 +195,7 @@ Also,**s1 must be declared with a sufficient size**
 
 # Libraries
 C has many useful libraries we can use directly to solve a problem. We have mentioned _string.h_ in section of string, here we are going to introduce some other helpful ones.
-## Math library
+## Math
 **#include <math.h>** and compile with `-lm` option
 #### sqrt
 `sqrt(x)` gets the square root of number x
