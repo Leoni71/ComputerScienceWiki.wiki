@@ -7,6 +7,7 @@
  - [Decision-Statement and loop](https://github.com/Leoni71/Learning-Path/wiki/C#decision-statement-and-loop)
  - [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
  - [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
+ - [String](https://github.com/Leoni71/Learning-Path/wiki/C#about-string)
 
 # C Basics
 ## Start everything with "Hello World".
@@ -122,6 +123,7 @@ The number in the square brackets ("12") is the number of elements in an array. 
 _Danger:_ Elements are undefined until explicitly initialized.
 
 Just like most programming language, using index to access to individual element. But C doesn't have slice like Python, and also can not print or read an entire array(except char arrays which are actually string).
+
 ## About String
 In C, there is no string type, we use an array of _char_ to store a string. There are mainly two ways:
 
