@@ -187,3 +187,26 @@ Both functions return **unsigned long** _-%lu_ format string
 #### strcat
 `strcat(s1,s2)` concatenate effect is like s1 = s1 + s2
 Also,**s1 must be declared with a sufficient size**
+
+# File I/O
+
+# Libraries
+C has many useful libraries we can use directly to solve a problem. We have mentioned _string.h_ in section of string, here we are going to introduce some other helpful ones.
+## Math library
+**#include <math.h>** and compile with `-lm` option
+#### sqrt
+`sqrt(x)` gets the square root of number x
+#### pow
+`pow(x,y)` return x^y
+#### exp
+`exp(x)` return _e_^x
+#### log
+`log(x)` return natural log
+#### log10
+`log10(x)` return log base 10
+#### ceil/floor
+`ceil(x)` and `floor(x)` round up / down to nearest integer respectively
+#### sin
+`sin(x)` return sine value of x(other trigonometric functions available)
+
+
