@@ -36,6 +36,30 @@ gcc Hello_World.c
 If we want to change the name of the output file, we can use **-o** flag while using gcc command.
 `gcc source_file.c -o preferred_name`
 
+### Inside the "compile step"
+1. Preprocessor
+ - Bring together all the code that belongs together
+ - Process the directives that start with #, such as #include, #define.
+2. Compiler
+ - Turn human-readable source code into object code
+ - Might yiedl warnings & errors if your code has msitakes that are "visible" to compiler
+3. Linker
+ - Bring together all the relevant object code into a single executable file
+ - Might yield warnings & errors if relevant code is missing, there's a naming conflict, etc.
+
+### Function declaration
+We can "declare" a function before function that calls it, then fully define it later, after calling function's definition.
+```
+#include <stdio.h>
+
+float func1(int x, float y);
+
+int main(){
+...
+```
+- The declaration like this in the above example, should come before the definition of the main function.
+- In the declaration, the name of the parameters can be omitted. But it would be nice to still have them to enhance the "code readability"
+
 ### Command-line arguments
 args_eg_1.c:
 ```
@@ -49,7 +73,7 @@ int main(int argc, char* argv[]){
    return 0;
 }
 ```
-After compiling and running: `gcc args_eg_1.c`, `./a.out rosebud`, it returns:
+After compiling  and running: `gcc args_eg_1.c`, `./a.out rosebud`, it returns:
 
 ```
 argc = # arguments + 1: 2
@@ -57,6 +81,7 @@ argv[0] = ./a.out
 argv[1] = rosebud
 ```
 Obviously, _argc_ is a parameter that equals the number of command-line arguments. The program name(./a.out here) counts as the first.
+
 ## Basic Types
 ### Common datatypes
 * Integer--_int_, _unsigned_,_long_
@@ -235,15 +260,20 @@ int foo(char c, int i){
    return i;
 }
 ```
-In this case, we define our own function named _foo_. Every function has a return type, here is _int_ means integer. (A function returning nothing has return type _void_, and does not need a return statement.) Within the parenthesis, is the parameter list, we declare the parameters and their types required for this function.
+In this case, we define our own function named _foo_. Every function has a return type, here is _int_ means integer. (A function returning nothing has return type _void_, and does not need a return statement.) Within the parenthesis, is the parameter list, we declare the parameters and their types required for this function. 
 
-###Call a function:
+### Call a function:
 ```
 int a = 100;
 char b = 'a';
 int c = foo(b, a);
 ```
-Here, variable _c_ will have the value of 100.
+Here, variable _c_ will have the value of 100. 
+
+Note: **only the values of arguments will be passed into function, not their "addresses"**
+
+### Function declaration
+
 
 # File I/O
 `fopen("output.txt","w");` open file output.txt in writing mode("w"), there are several possible modes for this function:
