@@ -3,6 +3,7 @@
 ## Menu
 ### [C Basics](https://github.com/Leoni71/Learning-Path/wiki/C#c-basics)
  - [Start everything with "Hello World"](https://github.com/Leoni71/Learning-Path/wiki/C#start-everything-with-hello-world)
+ - [Compiling](https://github.com/Leoni71/Learning-Path/wiki/C#compiling)
  - [Basic types](https://github.com/Leoni71/Learning-Path/wiki/C#basic-types)
  - [Decision-Statement and loop](https://github.com/Leoni71/Learning-Path/wiki/C#decision-statement-and-loop)
  - [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
@@ -20,6 +21,16 @@ The `#include <stdio.h>` in the first line is a preprocessor directive, there ar
  main in this statement is a function, actually, it's the most special one. Because every program has exactly one main function, it's the entrance of the whole program. We could define any function as we need. And every function must have it's return type and parameters. In this case, function main has the return value of `int` which stands for integer. It means it will return an integer value as output of the function. In the parentheses, is where we put parameters for the function. Here, we use `void` because this function doesn't need any parameters and that's what we usually do on main function.
 
 `printf("Hello, World!\n");`:
+
+## Compiling
+C is an compiled language instead of an interpreted language. After editing the .c file, we have to compile it into an executable file first, then run it. Normally we use _gcc_ as our compiler, and the default name of the output is **a.out**
+```
+gcc Hello_World.c
+./a.out
+```
+If we want to change the name of the output file, we can use **-o** flag while using gcc command.
+`gcc source_file.c -o preferred_name`
+
 
 ## Basic Types
 ### Common datatypes
@@ -133,12 +144,46 @@ In C, there is no string type, we use an array of _char_ to store a string. Ther
 
 **String is _null-terminated_, so the null-character indicates the end of the string(No matter it's at or not at the end of the string.)**
 
+### Make string copy
+**Never forget to copy the _null-character_ **
+
+Bad copy
+```
+const char str[] = "hello";
+char str_copy[5];
+for(int i=0;i<5;i++){
+   str_copy[i] = str[i];
+}
+```
+
+Good copy
+```
+const char str[] = "hello";
+char str_copy[6];
+for(int i=0;i<6;i++){
+   str_copy[i] = str[i];
+}
+```
 ### String library functions
 
-#### strlen
-`strlen` function returns number of chars before \0
+#### strlen & sizeof
+`strlen(str)` function returns number of chars before \0
 
-`sizeof` function returns amount of space occupied by variable
+`sizeof` function returns amount of space occupied by variable or a type
 
 Both functions return **unsigned long** _-%lu_ format string
 
+#### strcmp
+`strcmp(s1,s2)` compares two string according to character ASCII values.
+
+*negative: s1 before s2.  e.g. `strcmp("abc","abd")`
+*zero: s1 and s2 equal.  e.g. `strcmp("bg","bg")`
+*positive: s1 after s2.  e.g. `strcmp("ad","acg")`
+
+#### strcpy
+`strcpy(s1,s2)` copy effect is like s1 = s2
+**s1 must be declared with a sufficient size**
+
+#### strcat
+`strcat(s1,s2)` concatenate effect is like s1 = s1 + s2
+Also,**s1 must be declared with a sufficient size**
