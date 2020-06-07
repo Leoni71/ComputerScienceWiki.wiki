@@ -47,19 +47,6 @@ If we want to change the name of the output file, we can use **-o** flag while u
  - Bring together all the relevant object code into a single executable file
  - Might yield warnings & errors if relevant code is missing, there's a naming conflict, etc.
 
-### Function declaration
-We can "declare" a function before function that calls it, then fully define it later, after calling function's definition.
-```
-#include <stdio.h>
-
-float func1(int x, float y);
-
-int main(){
-...
-```
-- The declaration like this in the above example, should come before the definition of the main function.
-- In the declaration, the name of the parameters can be omitted. But it would be nice to still have them to enhance the "code readability"
-
 ### Command-line arguments
 args_eg_1.c:
 ```
@@ -273,6 +260,17 @@ Here, variable _c_ will have the value of 100.
 Note: **only the values of arguments will be passed into function, not their "addresses"**
 
 ### Function declaration
+We can "declare" a function before function that calls it, then fully define it later, after calling function's definition.
+```
+#include <stdio.h>
+
+float func1(int x, float y);
+
+int main(){
+...
+```
+- The declaration like this in the above example, should come before the definition of the main function.
+- In the declaration, the name of the parameters can be omitted. But it would be nice to still have them to enhance the "code readability"
 
 
 # File I/O
