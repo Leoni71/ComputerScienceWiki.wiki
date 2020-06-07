@@ -70,6 +70,11 @@ argv[1] = rosebud
 Obviously, _argc_ is a parameter that equals the number of command-line arguments. The program name(./a.out here) counts as the first.
 
 ## Basic Types
+### Constant and Variable
+variables: `int a;`, `float b=0;`
+
+constant: `const int c=32;`
+
 ### Common datatypes
 * Integer--_int_, _unsigned_,_long_
 * Floating-point--_float_,_double_
@@ -86,11 +91,6 @@ The number in the square brackets ("12") is the number of elements in an array. 
 _Danger:_ Elements are undefined until explicitly initialized.
 
 Just like most programming language, using index to access to individual element. But C doesn't have slice like Python, and also can not print or read an entire array(except char arrays which are actually string).
-
-### Constant and Variable
-variables: `int a;`, `float b=0;`
-
-constant: `const int c=32;`
 
 ## Decision-Statement and Loop
 ### _if_
