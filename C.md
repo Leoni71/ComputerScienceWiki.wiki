@@ -7,13 +7,13 @@
  - [Basic types](https://github.com/Leoni71/Learning-Path/wiki/C#basic-types)
  - [Decision-Statement and loop](https://github.com/Leoni71/Learning-Path/wiki/C#decision-statement-and-loop)
  - [About stdio](https://github.com/Leoni71/Learning-Path/wiki/C#about-stdio)
- - [Array](https://github.com/Leoni71/Learning-Path/wiki/C#array)
  - [String](https://github.com/Leoni71/Learning-Path/wiki/C#about-string)
  - [Assertions](https://github.com/Leoni71/Learning-Path/wiki/C#assertion)
  - [Function](https://github.com/Leoni71/Learning-Path/wiki/C#function)
 ### [File I/O](https://github.com/Leoni71/Learning-Path/wiki/C#file-io-1)
 ### [Libraries](https://github.com/Leoni71/Learning-Path/wiki/C#libraries-1)
  - [math.h](https://github.com/Leoni71/Learning-Path/wiki/C#math)
+ - [ctype.h](https://github.com/Leoni71/Learning-Path/wiki/C#ctype)
 
 # C Basics
 ## Start everything with "Hello World".
@@ -76,10 +76,16 @@ Obviously, _argc_ is a parameter that equals the number of command-line argument
 * Character--_char_(must be in **single quotes**: `'A'`,`'4'`)
 * Boolean--_bool_(require **`#include <stdbool.h>`**)
 
-### character library
-`#include <ctype.h>` contains a bunch of useful functions we can apply to character values, such as:
+### Array
+An _array_ variable is a collection of elements **in the same declared type** laid out consecutively in memory.
 
-`isalpha()`, `isdigit()`, `islower()`, `isspace()`, `tolower()`, `toupper()`
+e.g. `int a[12]`
+
+The number in the square brackets ("12") is the number of elements in an array. **Must be declared in array declaration**, however, when initializing with `{...}`, array size can be omitted. 
+
+_Danger:_ Elements are undefined until explicitly initialized.
+
+Just like most programming language, using index to access to individual element. But C doesn't have slice like Python, and also can not print or read an entire array(except char arrays which are actually string).
 
 ### Constant and Variable
 variables: `int a;`, `float b=0;`
@@ -160,17 +166,6 @@ This function works similarly to the printf output function for reading formatte
 `scanf("%d", &i)` **`&` here is used to get the memory location of the variable**
 
 Function _scanf_ returns a value, it's the number of input items assigned. A return value of **EOF**(which is -1) indicates that no input at all was available.
-
-## Array
-An _array_ variable is a collection of elements **in the same declared type** laid out consecutively in memory.
-
-e.g. `int a[12]`
-
-The number in the square brackets ("12") is the number of elements in an array. **Must be declared in array declaration**, however, when initializing with `{...}`, array size can be omitted. 
-
-_Danger:_ Elements are undefined until explicitly initialized.
-
-Just like most programming language, using index to access to individual element. But C doesn't have slice like Python, and also can not print or read an entire array(except char arrays which are actually string).
 
 ## About String
 In C, there is no string type, we use an array of _char_ to store a string. There are mainly two ways:
@@ -305,3 +300,17 @@ C has many useful libraries we can use directly to solve a problem. We have ment
 `sin(x)` return sine value of x(other trigonometric functions available)
 
 
+## Ctype
+**#include <ctype.h>** contains a bunch of useful functions we can apply to character values, such as:
+#### isalpha
+`isalpha(x)` check whether x is a letter
+#### isdigit
+`isdigit(x)` check whether x is from 0-9
+#### islower
+`islower(x)` check whether x is a lower case letter
+#### isspace
+`isspace(x)` check whether x is " "
+#### tolower
+`tolower(x)` transfer x into lower case
+#### toupper
+`toupper(x)` transfer x into upper case
