@@ -2,7 +2,7 @@
 
 >On this page, I'm going to write things about how would we use Linux during the development process. It mostly bases on my courses and my practices. So it's pretty direct to the content for solving a problem, it's practical, which means there are **few theoretical** stuffs here. 
 
->If you want to know the history, the development path of Linux or the inner-core of Linux, it's better to google it or find some resources such as [鸟哥私房菜](http://cn.linux.vbird.org/linux_basic/linux_basic.php)(which is a tutorial in Chinese) and [Unix/Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/) or you can even take an online course to learn comprehensively. 
+>If you want to know the history, the development path of Linux or the inner-core of Linux, it's better to google it or find some resources such as [鸟哥私房菜](http://cn.linux.vbird.org/linux_basic/linux_basic.php)(which is a tutorial in Chinese) and [Unix/Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/) or you can even take an online course to learn it comprehensively. 
 
 >Hope this page helps!
 
