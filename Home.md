@@ -2,6 +2,8 @@ Welcome to my wiki!
 
 I use this page to record my rookie learning path. 
 
+But now, it seems like the summary of what I've learned.
+
 [C](https://github.com/Leoni71/Study_Log/wiki/C)
 
 [Git](https://github.com/Leoni71/Study_Log/wiki/Git)
