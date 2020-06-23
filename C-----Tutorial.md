@@ -1,7 +1,7 @@
 # C++ 
 
 ## Menu
-### [C++ Basics](https://github.com/Leoni71/Learning-Path/wiki/C++#c++-basics)
+### [C++ Basics](https://github.com/Leoni71/Learning-Path/wiki/C---Tutorial#c-basics-1)
 
 # C++ Basics
 ## Intro to C++
