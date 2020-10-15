@@ -1,6 +1,6 @@
 # Menu
-[What is Programming](https://github.com/Leoni71/Learning-Path/wiki/_new#what-is-programming)
-[Compiling Programs](https://github.com/Leoni71/Learning-Path/wiki/_new#compiling-programs)
+[What is Programming](https://github.com/Leoni71/Learning-Path/wiki/Computer-Science-Common-Senses/#what-is-programming)
+[Compiling Programs](https://github.com/Leoni71/Learning-Path/wiki/Computer-Science-Common-Senses#compiling-programs)
 ***
 ## What is Programming
 
@@ -22,13 +22,13 @@ An interpreter reads a high-level program and executes it, meaning that it does 
 
 In contrast, a compiler reads the entire program and translates it completely before the program starts running. The high-level program is called the **source code**. The translated program is called the **object code**, or the **executable**. Once a program is compiled, you can execute it repeatedly without further translation of the source code. As a result,** compiled programs often run faster than interpreted programs.**
 
-###Python
+#### Python
 is an interpreted language. It provides interactive command line window that we can run a line of code immediately without compiling.
 
-###C++
+#### C++
 is a compiled language. It uses GCC(GNU C Compiler) to compile its source files(.c/.cpp) into object files(.o) and link object files into an executable.
 
-###Java
+#### Java
 is both compiled and interpreted language. Instead of translating source code directly into an executable, the Java compiler generates code for a virtual machine. This "imaginary" machine has the functionality common to desktops, laptops, tablets, phones, etc. Its language, called Java **byte code**, looks like object code and is easy and fast to interpret.
 
 As a result, it’s possible to compile a Java program on one machine, transfer the byte code to another machine, and run the byte code on that other machine.
