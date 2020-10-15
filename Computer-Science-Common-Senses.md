@@ -18,6 +18,24 @@ Two kinds of programs translate high-level languages into low-level languages: *
 
 An interpreter reads a high-level program and executes it, meaning that it does what the program says. It processes the program a little at a time, alternately reading lines and performing computations.
 
+![How interpreted languages are executed](https://github.com/Leoni71/Learning-Path/blob/master/img/cscs_1.png)
 
+In contrast, a compiler reads the entire program and translates it completely before the program starts running. The high-level program is called the **source code**. The translated program is called the **object code**, or the **executable**. Once a program is compiled, you can execute it repeatedly without further translation of the source code. As a result,** compiled programs often run faster than interpreted programs.**
+
+###Python
+is an interpreted language. It provides interactive command line window that we can run a line of code immediately without compiling.
+
+###C++
+is a compiled language. It uses GCC(GNU C Compiler) to compile its source files(.c/.cpp) into object files(.o) and link object files into an executable.
+
+###Java
+is both compiled and interpreted language. Instead of translating source code directly into an executable, the Java compiler generates code for a virtual machine. This "imaginary" machine has the functionality common to desktops, laptops, tablets, phones, etc. Its language, called Java **byte code**, looks like object code and is easy and fast to interpret.
+
+As a result, it’s possible to compile a Java program on one machine, transfer the byte code to another machine, and run the byte code on that other machine.
+![The process of compiling and running a Java program](https://github.com/Leoni71/Learning-Path/blob/master/img/cscs_2.png)
+
+The Java compiler is a program named javac. It translates .java files into .class files that store the resulting byte code. The Java interpreter is another program, named java, which is short for “Java Virtual Machine” (JVM).
+
+The programmer writes source code in the file _Hello.java_ and uses **javac** to compile it. If there are no errors, the compiler saves the byte code in the file _Hello.class_. To run the program, the programmer uses **java** to interpret the byte code. The result of the program is then displayed on the screen.
 ***
 Reference: [Think Java](https://greenteapress.com/thinkjava7/html/chapter-01.html)
