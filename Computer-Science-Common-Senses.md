@@ -33,6 +33,7 @@ is a compiled language. It uses GCC(GNU C Compiler) to compile its source files(
 is both compiled and interpreted language. Instead of translating source code directly into an executable, the Java compiler generates code for a virtual machine. This "imaginary" machine has the functionality common to desktops, laptops, tablets, phones, etc. Its language, called Java **byte code**, looks like object code and is easy and fast to interpret.
 
 As a result, it’s possible to compile a Java program on one machine, transfer the byte code to another machine, and run the byte code on that other machine.
+
 ![The process of compiling and running a Java program](https://github.com/Leoni71/Learning-Path/blob/master/img/cscs_2.png)
 
 The Java compiler is a program named javac. It translates .java files into .class files that store the resulting byte code. The Java interpreter is another program, named java, which is short for “Java Virtual Machine” (JVM).
