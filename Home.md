@@ -10,8 +10,6 @@ But now, it seems like the summary of what I've learned.
 
 [Go](https://github.com/Leoni71/Study_Log/wiki/Go)
 
-[Jupyter](https://github.com/Leoni71/Study_Log/wiki/Jupyter)
-
 [Latex](https://github.com/Leoni71/Study_Log/wiki/Latex)
 
 [Linux](https://github.com/Leoni71/Study_Log/wiki/Linux)
