@@ -6,6 +6,8 @@ But now, it seems like the summary of what I've learned.
 
 [C](https://github.com/Leoni71/Study_Log/wiki/C)
 
+[C++](https://github.com/Leoni71/Learning-Path/wiki/.cpp)
+
 [Git](https://github.com/Leoni71/Study_Log/wiki/Git)
 
 [Go](https://github.com/Leoni71/Study_Log/wiki/Go)
