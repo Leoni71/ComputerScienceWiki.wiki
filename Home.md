@@ -4,7 +4,7 @@ I use this page to record my rookie learning path.
 
 But now, it seems like the summary of what I've learned.
 
-[Basic CS Knowledge](https://github.com/Leoni71/Learning-Path/wiki/Computer-Science-Common-Senses)
+[Basic CS Knowledge](https://github.com/Leoni71/Learning-Path/wiki/Computer-Science-Basics)
 
 [C](https://github.com/Leoni71/Study_Log/wiki/C)
 
