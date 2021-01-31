@@ -19,7 +19,9 @@ This repo stores the notes and summary of some topics I've learned. It helps me 
 
 [C++](https://github.com/Leoni71/Learning-Path/wiki/.cpp)
 
-[Python Tips](https://github.com/Leoni71/Study_Log/wiki/Python-Tips)
+[Java]()
+
+[Python](https://github.com/Leoni71/Study_Log/wiki/Python-Tips)
 
 [Go](https://github.com/Leoni71/Study_Log/wiki/Go)
 
