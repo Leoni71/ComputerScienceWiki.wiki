@@ -1,6 +1,6 @@
 This page mainly focuses on common interview topics and questions related to network. But it will be organized in a top-down approach as in some textbooks.
 
-此篇主要围绕常见的面试类计网问题展开，但依然沿用部分课本中自顶向下的方式组织内容（即从整体架构到应用层直至物理层的方式）。
+此篇主要围绕常见的面试类计网问题（八股文）展开，但依然沿用部分课本中自顶向下的方式组织内容（即从整体架构到应用层直至物理层的方式）。
 
 ## Menu
 >[Network Architecture(OSI)/Layers](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#network-architectureosilayers)
