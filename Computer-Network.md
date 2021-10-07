@@ -1,17 +1,21 @@
-This page mainly focuses on common interview topics and questions related to network. But it will be organized in a top-down approach as in some textbooks.
+This page includes two parts of content. The first part holds my learning notes for the book _TCP/IP Illustrated_. The second half mainly focuses on common interview topics and questions related to network. It will be organized in a top-down approach as in some textbooks.
 
-此篇主要围绕常见的面试类计网问题（八股文）展开，但依然沿用部分课本中自顶向下的方式组织内容（即从整体架构到应用层直至物理层的方式）。
+此篇主要分为两部分，第一部分是学习《TCP/IP 详解》的读书笔记。后半部分围绕常见的面试类计网问题（八股文）展开，但依然沿用部分课本中自顶向下的方式组织内容（即从整体架构到应用层直至物理层的方式）。
 
-## Menu
->[Network Architecture(OSI)/Layers](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#network-architectureosilayers)
+# Menu
+> [TCP/IP Illustrated(《TCP/IP 详解》)](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#tcpip-illustrated)
 
->[TCP](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#tcp)
+> [Interview Questions](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#interview-questions)
+
+1. [Network Architecture(OSI)/Layers](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#network-architectureosilayers)
+
+2. [TCP](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#tcp)
 * [TCP Handshakes]()
 * [TCP Flow Control/流量控制]()
 * [TCP Congestion Control/拥塞控制]()
 * [TCP vs. UDP]()
 
->[HTTP&HTTPS](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#httphttps)
+3. [HTTP&HTTPS](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#httphttps)
 * [HTTP Cache](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#http-cache)
 * [HTTP Cookies](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#http-cookies)
 * [HTTP Messages](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#http-messages)
@@ -21,9 +25,57 @@ This page mainly focuses on common interview topics and questions related to net
 * [HTTP & CRUD](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#http--crud)
 * []()
 
->[DNS](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#dns)
+4. [DNS](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#dns)
 
->[ARP](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#arp)
+5. [ARP](https://github.com/Leoni71/ComputerScienceWiki/wiki/Computer-Network#arp)
+
+# TCP/IP Illustrated
+
+## 1. Introduction
+
+## 2. The Internet Address Architecture
+
+## 3. Link Layer
+
+## 4. ARP: Address Resolution Protocol
+
+## 5. The Internet Protocol(IP)
+
+## 6. System Configuration: DHCP and Autoconfiguration
+
+## 7. Firewalls and Network Address Translation(NAT)
+
+## 8. ICMPv4 and ICMPv6: Internet Control Message Protocol
+
+## 9. Broadcasting and Local Multicasting(IGMP and MLD)
+
+## 10. User Datagram Protocol(UDP) and IP Fragmentation
+
+## 11. Name Resolution and the Domain Name System(DNS)
+
+## 12. TCP: The Transmission Control Protocol(Preliminaries)
+
+## 13. TCP Connection Management
+
+## 14. TCP Timeout and Retransmission
+
+## 15. TCP Data Flow and Window Management
+
+## 16. TCP Congestion Control
+
+## 17. TCP Keepalive
+
+## 18. Security: EAP, IPsec, TLS, DNSSEC, and DKIM
+
+
+
+
+
+
+
+
+# Interview Questions
+
 
 ## Network Architecture(OSI)/Layers
 
