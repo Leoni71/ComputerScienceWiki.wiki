@@ -52,6 +52,7 @@ This page includes two parts of content. The first part holds my learning notes 
 
 ## 1. Introduction
 
+Effective communication depends on the use of a common language.
 ## 2. The Internet Address Architecture
 
 ## 3. Link Layer
